@@ -1,0 +1,59 @@
+% AVrateVoyager stimuli list
+% Columns: filename (path relative to app/media/), condition
+% Conditions:
+%   ai_orig      = original AI-generated image (no filter)
+%   ai_pref      = AI image with preferred filter applied
+%   real_orig    = original real photograph
+%   real_pref    = real photo with preferred filter applied
+%
+% 48 stimuli = 12 representative images × 4 conditions
+% (selected to cover diverse filter types and image content)
+%
+ai/p01.png,ai_orig
+ai_pref/p01.png,ai_pref
+real/p01.png,real_orig
+real_pref/p01.png,real_pref
+ai/p03.png,ai_orig
+ai_pref/p03.png,ai_pref
+real/p03.png,real_orig
+real_pref/p03.png,real_pref
+ai/p05.png,ai_orig
+ai_pref/p05.png,ai_pref
+real/p05.png,real_orig
+real_pref/p05.png,real_pref
+ai/p08.png,ai_orig
+ai_pref/p08.png,ai_pref
+real/p08.png,real_orig
+real_pref/p08.png,real_pref
+ai/p12.png,ai_orig
+ai_pref/p12.png,ai_pref
+real/p12.png,real_orig
+real_pref/p12.png,real_pref
+ai/p16.png,ai_orig
+ai_pref/p16.png,ai_pref
+real/p16.png,real_orig
+real_pref/p16.png,real_pref
+ai/p21.png,ai_orig
+ai_pref/p21.png,ai_pref
+real/p21.png,real_orig
+real_pref/p21.png,real_pref
+ai/p26.png,ai_orig
+ai_pref/p26.png,ai_pref
+real/p26.png,real_orig
+real_pref/p26.png,real_pref
+ai/p34.png,ai_orig
+ai_pref/p34.png,ai_pref
+real/p34.png,real_orig
+real_pref/p34.png,real_pref
+ai/p42.png,ai_orig
+ai_pref/p42.png,ai_pref
+real/p42.png,real_orig
+real_pref/p42.png,real_pref
+ai/p48.png,ai_orig
+ai_pref/p48.png,ai_pref
+real/p48.png,real_orig
+real_pref/p48.png,real_pref
+ai/p50.png,ai_orig
+ai_pref/p50.png,ai_pref
+real/p50.png,real_orig
+real_pref/p50.png,real_pref

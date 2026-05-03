@@ -1,0 +1,9 @@
+{
+    "welcome_msg": "Instagram Filter Quality Study",
+    "rating_template": "rating/acr5.tpl",
+    "title": "Image Quality & Appeal Study",
+    "max_stimuli": 48,
+    "cookie_secret": "insta-filter-study-2025",
+    "http_user_name": "admin",
+    "http_user_password": "filtertest"
+}
